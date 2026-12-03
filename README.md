@@ -4,8 +4,8 @@
 
 | If you are… | Start here | Try this |
 | --- | --- | --- |
-| A grower | [Open Field Card 01](public/field/01/assets/Field_Card_01.pdf) | Read or print the card and check how it folds. |
-| A reader | [Visit the reading companion](public/field/01/card.html) | Explore the screen version of the publication. |
+| A grower | [Open Field Card 01 (PDF)](public/field/01/assets/Field_Card_01.pdf) · two pages, 4 × 6 inches each | For a fold test, report paper size, print scale (Actual Size/100% or Fit), and duplex flip edge if used. |
+| A reader | [Visit the reading companion](https://potify-first-cycle.wile-e-coyot.chatgpt.site/field/01/card.html) | Explore the screen version of the publication. |
 | A contributor | [Review the project tree](docs/DIRECTORY.md) | Distinguish print feedback from a screen-only check. |
 
 [Complete repository directory tree](docs/DIRECTORY.md)
